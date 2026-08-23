@@ -52,6 +52,22 @@ except ImportError:  # pragma: no cover
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 TRUTHY = {"1", "true", "yes", "y", "opt-in", "optin", "consented", "subscribed"}
 
+BANNER = r"""
+  ___   ____ ___ ____   _    _   _
+ / _ \ / ___|_ _|  _ \ / \  | \ | |
+| | | | |  _ | || | | / _ \ |  \| |
+| |_| | |_| || || |_| / ___ \| |\  |
+ \___/ \____|___|____/_/   \_\_| \_|
+      C Y B 3 R G O D   ::   bulk email sender
+"""
+
+
+def print_banner() -> None:
+    """Print the OGIDAN ASCII banner (suppress with CYB3RGOD_NO_BANNER=1)."""
+    if os.environ.get("CYB3RGOD_NO_BANNER") in ("1", "true", "yes"):
+        return
+    print(BANNER)
+
 
 # --------------------------------------------------------------------------- #
 # Configuration
@@ -512,6 +528,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: Optional[list[str]] = None) -> int:
     args = build_parser().parse_args(argv)
+    print_banner()
     cfg = Config.load(args.config)
     cfg.raw["_config_dir"] = str(Path(args.config).resolve().parent)
     if args.command == "send":
