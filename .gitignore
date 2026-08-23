@@ -28,3 +28,12 @@ dist-ssr
 !.dev.vars.example
 .env*
 !.env.example
+
+# CYB3RGOD — never commit secrets, real lists, or send logs
+cyb3rgod/config.yaml
+cyb3rgod/data/recipients.csv
+cyb3rgod/data/suppression.csv
+cyb3rgod/data/send_log.csv
+cyb3rgod/data/bounce_log.csv
+__pycache__/
+*.pyc
