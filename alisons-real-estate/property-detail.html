@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Property Details | ALI &amp; SONS LTD</title>
+<meta id="meta-desc" name="description" content="Property details from ALI &amp; SONS LTD, Akure, Ondo State.">
+<meta name="theme-color" content="#06090A">
+<meta name="robots" content="index, follow">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0F0D'/%3E%3Cpath d='M18 45 32 19l14 26' stroke='%23FF6B3D' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Space+Grotesk:wght@300..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var t=localStorage.getItem("as-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="fx-aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="fx-grain" aria-hidden="true"></div>
+
+<header class="site-header" id="site-header">
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="logo">
+      <span class="mark">A&amp;S</span>
+      <span class="logo-text">ALI &amp; SONS<small>Building Properties</small></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html" class="active">Properties</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="contact.html?intent=inspection" class="btn btn-primary btn-sm magnetic">Schedule Inspection</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="container" style="padding-top:1.8rem;">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / <a href="properties.html">Properties</a> / <span id="crumb-title">Property</span>
+    </div>
+  </div>
+
+  <!-- Fallback when the id doesn't resolve -->
+  <div id="not-found" class="container section" style="display:none;">
+    <div class="section-head">
+      <span class="eyebrow">404</span>
+      <h1>Property Not Found</h1>
+      <p>This listing may have been sold, withdrawn, or the link is incorrect.</p>
+      <div class="hero-ctas" style="margin-top:1.5rem;">
+        <a href="properties.html" class="btn btn-primary">Browse All Properties</a>
+        <a href="contact.html" class="btn btn-outline">Ask Us Directly</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="detail-root" class="container section-tight">
+    <div class="gallery" id="gallery" style="margin-bottom:.8rem;"></div>
+    <div class="gallery-thumbs" id="gallery-thumbs" style="margin-bottom:2.4rem;"></div>
+
+    <div class="detail-layout">
+      <div>
+        <span class="property-ref" id="d-ref"></span>
+        <h1 id="d-title" style="margin-top:.4rem; font-size:clamp(1.9rem,3.6vw,2.9rem);"></h1>
+        <p class="property-loc" id="d-loc" style="font-size:1rem; margin-bottom:1.6rem;"></p>
+
+        <div class="spec-grid" style="margin-bottom:2.4rem;">
+          <div><div class="spec-label">Property Type</div><div class="spec-val" id="d-type"></div></div>
+          <div><div class="spec-label">Land / Property Size</div><div class="spec-val" id="d-size"></div></div>
+          <div id="d-bed-wrap"><div class="spec-label">Bedrooms</div><div class="spec-val" id="d-bed"></div></div>
+          <div id="d-bath-wrap"><div class="spec-label">Bathrooms</div><div class="spec-val" id="d-bath"></div></div>
+        </div>
+
+        <h3>Description</h3>
+        <p id="d-desc" class="text-soft"></p>
+
+        <hr class="divider">
+        <h3>Features</h3>
+        <ul class="feature-list" id="d-features"></ul>
+
+        <hr class="divider">
+        <h3>Available Documentation</h3>
+        <ul class="doc-list" id="d-docs"></ul>
+        <p class="disclaimer" style="margin-top:1.4rem;">
+          Property information and documentation should be independently verified by the
+          prospective buyer before completing any transaction.
+        </p>
+
+        <hr class="divider">
+        <h3>Location Information</h3>
+        <p class="text-soft" id="d-location-info"></p>
+
+        <hr class="divider">
+        <h3>Inspection Information</h3>
+        <p class="text-soft">
+          Inspections are by appointment. Use the Schedule Inspection button to request a
+          convenient date and time — our team confirms by phone or WhatsApp.
+        </p>
+      </div>
+
+      <aside class="sticky-inquiry">
+        <span class="property-price" id="d-price"></span>
+        <span class="property-status" id="d-status-badge"></span>
+
+        <a class="btn btn-primary btn-block" id="d-schedule" href="#">Schedule Inspection</a>
+        <a class="btn btn-whatsapp btn-block" id="d-whatsapp" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-outline btn-block" id="d-call" href="tel:+2347040840578">Call Agent</a>
+
+        <div class="inquiry-meta">
+          Ref <span id="d-meta-ref">—</span><br>
+          Akure · Ondo State<br>
+          Response within 1 business day
+        </div>
+      </aside>
+    </div>
+
+    <hr class="divider">
+    <div class="section-head" style="margin-bottom:2rem;">
+      <span class="eyebrow">Keep Looking</span>
+      <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);">You may also be interested in</h2>
+    </div>
+    <div class="grid grid-3" id="related-grid"></div>
+  </div>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<div id="wa-float-host"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/footer.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", async () => {
+    const id = new URLSearchParams(location.search).get("id");
+    const allProperties = await getProperties();
+    const property = allProperties.find(p => p.id === id);
+
+    if(!property){
+      document.getElementById("detail-root").style.display = "none";
+      document.getElementById("not-found").style.display = "block";
+      return;
+    }
+
+    /* ---------- Head + copy ---------- */
+    document.title = `${property.title} | ALI & SONS LTD`;
+    document.getElementById("meta-desc").setAttribute("content",
+      `${property.title} in ${property.location} — ${property.priceLabel}. ${property.desc}`);
+
+    document.getElementById("crumb-title").textContent = property.title;
+    document.getElementById("d-ref").textContent   = property.ref;
+    document.getElementById("d-meta-ref").textContent = property.ref;
+    document.getElementById("d-title").textContent  = property.title;
+    document.getElementById("d-loc").innerHTML =
+      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>` +
+      esc(property.location);
+
+    document.getElementById("d-type").textContent = `${property.type} · ${property.purpose}`;
+    document.getElementById("d-size").textContent = property.size;
+
+    if(property.bedrooms) document.getElementById("d-bed").textContent = property.bedrooms;
+    else document.getElementById("d-bed-wrap").style.display = "none";
+
+    if(property.bathrooms) document.getElementById("d-bath").textContent = property.bathrooms;
+    else document.getElementById("d-bath-wrap").style.display = "none";
+
+    document.getElementById("d-desc").textContent  = property.desc;
+    document.getElementById("d-price").textContent = property.priceLabel;
+
+    const statusBadge = document.getElementById("d-status-badge");
+    statusBadge.textContent = property.status;
+    statusBadge.className = "property-status " + statusClass(property.status);
+
+    document.getElementById("d-features").innerHTML =
+      (property.features || []).map(f => `<li>${esc(f)}</li>`).join("") ||
+      `<li>Full feature list available on request.</li>`;
+
+    document.getElementById("d-docs").innerHTML =
+      (property.docs || []).map(d => `<li>${esc(d)}</li>`).join("") ||
+      `<li>Documentation details shared on inspection.</li>`;
+
+    document.getElementById("d-location-info").textContent =
+      `Located in ${property.location}, within Akure, Ondo State — an area known for its ` +
+      `accessibility and ongoing development. Exact directions are shared upon scheduling an inspection.`;
+
+    /* ---------- Gallery ---------- */
+    const imgs = (property.images && property.images.length) ? property.images : [PLACEHOLDER_IMG];
+    document.getElementById("gallery").innerHTML = `
+      <div class="gallery-main"><img src="${esc(imgs[0])}" alt="${esc(property.title)} — main view" id="gallery-main-img"></div>
+      <div class="gallery-side">
+        <img src="${esc(imgs[1] || imgs[0])}" alt="${esc(property.title)} — view 2" loading="lazy">
+        <img src="${esc(imgs[2] || imgs[0])}" alt="${esc(property.title)} — view 3" loading="lazy">
+      </div>`;
+
+    if(imgs.length > 1){
+      const thumbs = document.getElementById("gallery-thumbs");
+      thumbs.innerHTML = imgs.map((src, i) =>
+        `<img src="${esc(src)}" alt="${esc(property.title)} thumbnail ${i + 1}" class="${i === 0 ? "active" : ""}" data-src="${esc(src)}" loading="lazy" tabindex="0" role="button">`
+      ).join("");
+
+      const pick = (thumb) => {
+        document.getElementById("gallery-main-img").src = thumb.dataset.src;
+        thumbs.querySelectorAll("img").forEach(t => t.classList.remove("active"));
+        thumb.classList.add("active");
+      };
+      thumbs.querySelectorAll("img").forEach(thumb => {
+        thumb.addEventListener("click", () => pick(thumb));
+        thumb.addEventListener("keydown", (e) => {
+          if(e.key === "Enter" || e.key === " "){ e.preventDefault(); pick(thumb); }
+        });
+      });
+    }
+
+    /* ---------- Actions ---------- */
+    document.getElementById("d-schedule").href =
+      `contact.html?intent=inspection&ref=${encodeURIComponent(property.ref)}`;
+    document.getElementById("d-whatsapp").href =
+      waLink(`Hello ALI & SONS LTD, I'm interested in ${property.title} (${property.ref}). Please send me more information.`);
+
+    /* ---------- Related ---------- */
+    const sameType = allProperties.filter(p => p.id !== property.id && p.type === property.type).slice(0, 3);
+    renderPropertyGrid("related-grid",
+      sameType.length ? sameType : allProperties.filter(p => p.id !== property.id).slice(0, 3));
+  });
+</script>
+</body>
+</html>
