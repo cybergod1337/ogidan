@@ -1,0 +1,48 @@
+# CYB3RGOD — bulk email sender configuration (example)
+# Copy to config.yaml and fill in. config.yaml is git-ignored.
+#
+# One authenticated sending identity. Use YOUR provider / YOUR domain.
+# Set up SPF, DKIM and DMARC on the sending domain before you send at volume.
+
+sender:
+  # A single authenticated SMTP endpoint you are authorized to use.
+  host: "smtp.your-provider.com"
+  port: 587            # 587 (STARTTLS) or 465 (SMTPS)
+  use_tls: true        # STARTTLS on port 587
+  username: "apikey-or-username"
+  password_env: "CYB3RGOD_SMTP_PASSWORD"   # read from this env var, never hard-coded
+
+  # Honest From identity — must be a domain you control and are allowed to send as.
+  from_email: "campaigns@your-company.com"
+  from_name: "Your Company"
+  reply_to: "hello@your-company.com"
+
+  # Physical mailing address — required in commercial email by CAN-SPAM (US) and
+  # similar laws. Rendered into the footer of every message.
+  organization: "Your Company, Inc."
+  postal_address: "123 Example Street, Suite 100, City, ST 00000, Country"
+
+campaign:
+  subject: "Your subject line here"
+  template: "templates/letter.html"     # single shared HTML body (same for everyone)
+  # Optional plaintext alternative; auto-generated from HTML if omitted.
+  text_template: null
+
+lists:
+  recipients: "data/recipients.csv"     # columns: email[,name][,company][,consent]
+  suppression: "data/suppression.csv"   # emails that must never be mailed (unsubs, bounces)
+
+sending:
+  # Throttling protects your domain reputation and respects provider limits.
+  messages_per_minute: 60
+  batch_size: 50
+  # Require an explicit consent flag in the CSV. Strongly recommended: keep true.
+  require_consent: true
+  # Public URL that handles unsubscribe clicks and records the opt-out.
+  unsubscribe_url_base: "https://your-company.com/unsubscribe"
+  # List-Unsubscribe mailbox (one-click unsubscribe per RFC 8058).
+  unsubscribe_mailto: "unsubscribe@your-company.com"
+
+logging:
+  send_log: "data/send_log.csv"
+  bounce_log: "data/bounce_log.csv"

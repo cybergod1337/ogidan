@@ -1,0 +1,4 @@
+email,name,company,consent
+alex@example-corp.com,Alex Rivera,Example Corp,yes
+jordan@sample-inc.com,Jordan Lee,Sample Inc,yes
+no-consent@example.net,Pat Doe,Example Net,no

@@ -1,0 +1,28 @@
+<!-- CYB3RGOD campaign template.
+     One shared HTML body sent to the whole list. Safe merge fields (double braces):
+       name / company / sender_name / organization
+     The footer placeholder marks where the required postal address and
+     unsubscribe block are injected. If you remove it, the footer is appended
+     before the closing body tag automatically. -->
+<html>
+  <body style="font-family:Arial,Helvetica,sans-serif;color:#222;line-height:1.6;max-width:640px;margin:0 auto;padding:24px">
+    <p>Hi {{name}},</p>
+
+    <p>
+      A short, honest introduction to what your company offers and why it may be
+      relevant to {{company}}. Keep it clear and to the point — say who you are,
+      what you do, and what you would like the reader to do next.
+    </p>
+
+    <p>
+      <a href="https://your-company.com/learn-more"
+         style="display:inline-block;background:#0b5;padding:10px 18px;color:#fff;text-decoration:none;border-radius:6px">
+        Learn more
+      </a>
+    </p>
+
+    <p>Best regards,<br>{{sender_name}}<br>{{organization}}</p>
+
+    {{footer}}
+  </body>
+</html>
