@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Properties for Sale &amp; Rent in Akure | ALI &amp; SONS LTD</title>
+<meta name="description" content="Browse land, houses, apartments and commercial properties for sale and rent in Akure, Ondo State with ALI & SONS LTD. Filter by location, type, price and size.">
+<meta name="keywords" content="land for sale in Akure, houses for sale in Akure, property for sale in Akure, apartments for rent Akure">
+<link rel="canonical" href="https://www.aliandsonsltd.com/properties.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060707">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF4D1C'/%3E%3Ctext x='16' y='22' font-family='Arial Black,sans-serif' font-size='14' font-weight='900' fill='%23fff' text-anchor='middle'%3EA%26S%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("as-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="logo">
+      <span class="mark" aria-hidden="true">A&amp;S</span>
+      <span class="logo-txt"><b>ALI &amp; SONS</b><small>Building Properties</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html" class="active">Properties</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <span class="t-moon" aria-hidden="true">☾</span><span class="t-sun" aria-hidden="true">☀</span>
+      </button>
+      <a href="contact.html?intent=inspection" class="btn btn-primary btn-sm" data-magnetic>Book an inspection</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><i></i></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Properties</div>
+      <h1 class="split">Every listing, <span class="serif-it hl-ember">one place</span></h1>
+      <p>Land, houses, apartments and commercial space across Akure and Ondo State. Filter it down until you find the one.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(2rem,5vw,3.5rem);">
+    <div class="container">
+
+      <div class="filter-bar" data-reveal>
+        <div class="search-box">
+          <input type="text" id="prop-search" placeholder="Search by location, type or keyword…" aria-label="Search properties">
+        </div>
+        <div class="filter-pills" id="type-pills" role="group" aria-label="Filter by property type">
+          <button class="pill active" data-type="All">All</button>
+          <button class="pill" data-type="Land">Land</button>
+          <button class="pill" data-type="Houses">Houses</button>
+          <button class="pill" data-type="Apartments">Apartments</button>
+          <button class="pill" data-type="Commercial">Commercial</button>
+        </div>
+      </div>
+
+      <div class="advanced-filters" data-reveal>
+        <div class="field">
+          <label for="f-purpose">Purpose</label>
+          <select id="f-purpose"><option value="">Any</option><option>Sale</option><option>Rent</option></select>
+        </div>
+        <div class="field">
+          <label for="f-location">Location</label>
+          <select id="f-location"><option value="">Any</option></select>
+        </div>
+        <div class="field">
+          <label for="f-bedrooms">Bedrooms</label>
+          <select id="f-bedrooms"><option value="">Any</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option></select>
+        </div>
+        <div class="field">
+          <label for="f-price">Max price (₦)</label>
+          <input type="number" id="f-price" placeholder="e.g. 50000000" min="0">
+        </div>
+        <div class="field">
+          <label for="f-status">Availability</label>
+          <select id="f-status"><option value="">Any</option><option>Available</option><option>Under Offer</option><option>Sold</option><option>Rented</option></select>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="grid grid-3" id="all-grid"></div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container">
+      <span class="eyebrow" style="justify-content:center;" data-reveal>No luck?</span>
+      <h2 class="split">Can't find it? We'll go <span class="serif-it hl-ember">find it.</span></h2>
+      <p data-reveal>Tell us the brief and the budget — a lot of what we place never makes it onto the public list.</p>
+      <div class="hero-ctas" data-reveal>
+        <a href="contact.html" class="btn btn-solid btn-lg" data-magnetic>Tell us what you need <span class="btn-ico">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<div id="wa-float-host"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/footer.js"></script>
+<script>
+  let activeType = "All";
+  let allProperties = [];
+
+  function populateLocations(){
+    const sel = document.getElementById("f-location");
+    [...new Set(allProperties.map(p => p.location))].sort().forEach(l => {
+      const o = document.createElement("option");
+      o.value = l; o.textContent = l;
+      sel.appendChild(o);
+    });
+  }
+
+  function applyFilters(){
+    let list = allProperties;
+    if(activeType !== "All") list = list.filter(p => p.type === activeType);
+
+    const q = document.getElementById("prop-search").value.trim().toLowerCase();
+    if(q) list = list.filter(p => `${p.title} ${p.location} ${p.type} ${p.desc}`.toLowerCase().includes(q));
+
+    const purpose = document.getElementById("f-purpose").value;
+    if(purpose) list = list.filter(p => p.purpose === purpose);
+
+    const loc = document.getElementById("f-location").value;
+    if(loc) list = list.filter(p => p.location === loc);
+
+    const beds = document.getElementById("f-bedrooms").value;
+    if(beds) list = list.filter(p => p.bedrooms && p.bedrooms >= parseInt(beds, 10));
+
+    const maxPrice = document.getElementById("f-price").value;
+    if(maxPrice) list = list.filter(p => p.price <= parseFloat(maxPrice));
+
+    const status = document.getElementById("f-status").value;
+    if(status) list = list.filter(p => p.status === status);
+
+    document.getElementById("result-count").innerHTML =
+      `<b>${list.length}</b> propert${list.length === 1 ? "y" : "ies"} found`;
+    renderPropertyGrid("all-grid", list);
+  }
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    showGridLoading("all-grid", 6);
+    allProperties = await getProperties();
+    populateLocations();
+    applyFilters();
+
+    document.querySelectorAll("#type-pills .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#type-pills .pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeType = btn.dataset.type;
+        applyFilters();
+      });
+    });
+
+    ["prop-search","f-purpose","f-location","f-bedrooms","f-price","f-status"].forEach(id => {
+      const node = document.getElementById(id);
+      node.addEventListener("input", applyFilters);
+      node.addEventListener("change", applyFilters);
+    });
+
+    const urlType = new URLSearchParams(location.search).get("type");
+    if(urlType){
+      const btn = document.querySelector(`#type-pills [data-type="${urlType}"]`);
+      if(btn) btn.click();
+    }
+  });
+</script>
+</body>
+</html>

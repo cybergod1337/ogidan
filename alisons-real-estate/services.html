@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | Land, Property Management &amp; Construction in Akure | ALI &amp; SONS LTD</title>
+<meta name="description" content="ALI & SONS LTD offers land sales, property sales, property & apartment management, development, general contracting, interior decoration, site development and road grading in Akure, Ondo State.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.aliandsonsltd.com/services.html">
+<meta name="theme-color" content="#060707">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF4D1C'/%3E%3Ctext x='16' y='22' font-family='Arial Black,sans-serif' font-size='14' font-weight='900' fill='%23fff' text-anchor='middle'%3EA%26S%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("as-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="logo">
+      <span class="mark" aria-hidden="true">A&amp;S</span>
+      <span class="logo-txt"><b>ALI &amp; SONS</b><small>Building Properties</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <span class="t-moon" aria-hidden="true">☾</span><span class="t-sun" aria-hidden="true">☀</span>
+      </button>
+      <a href="contact.html?intent=inspection" class="btn btn-primary btn-sm" data-magnetic>Book an inspection</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><i></i></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Services</div>
+      <h1 class="split">Ten services. <span class="serif-it hl-lime">One phone number.</span></h1>
+      <p>From a first plot of land to a finished interior, ALI &amp; SONS LTD covers every stage of a property's life in Akure and Ondo State.</p>
+    </div>
+  </section>
+
+  <div class="marquee mono" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">Land Sales</span><span class="marquee-item">Property Sales</span>
+      <span class="marquee-item">Property Management</span><span class="marquee-item">Apartment Management</span>
+      <span class="marquee-item">Development</span><span class="marquee-item">General Contracting</span>
+      <span class="marquee-item">Interior Decoration</span><span class="marquee-item">Site Development</span>
+      <span class="marquee-item">Road Grading</span><span class="marquee-item">Consultancy</span>
+    </div>
+  </div>
+
+  <section class="section aura">
+    <div class="container">
+      <div class="bento" id="services-grid-all"></div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container">
+      <span class="eyebrow" style="justify-content:center;" data-reveal>Something else?</span>
+      <h2 class="split">Need a service that isn't <span class="serif-it hl-ember">on this list?</span></h2>
+      <p data-reveal>Tell us the requirement. If it touches land or buildings in Ondo State, we can usually help — or point you to someone who can.</p>
+      <div class="hero-ctas" data-reveal>
+        <a href="contact.html" class="btn btn-solid btn-lg" data-magnetic>Contact us <span class="btn-ico">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<div id="wa-float-host"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/footer.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderServiceGrid("services-grid-all", SERVICES, {
+      long: true,
+      wideAt: [0, 7],
+      href: s => `contact.html?intent=service&service=${encodeURIComponent(s.title)}`
+    });
+
+    if(location.hash){
+      const target = document.querySelector(location.hash);
+      if(target) setTimeout(() => target.scrollIntoView({ behavior:"smooth", block:"start" }), 140);
+    }
+  });
+</script>
+</body>
+</html>

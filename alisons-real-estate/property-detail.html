@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Property Details | ALI &amp; SONS LTD</title>
+<meta id="meta-desc" name="description" content="Property details from ALI & SONS LTD, Akure, Ondo State.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060707">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF4D1C'/%3E%3Ctext x='16' y='22' font-family='Arial Black,sans-serif' font-size='14' font-weight='900' fill='%23fff' text-anchor='middle'%3EA%26S%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("as-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="logo">
+      <span class="mark" aria-hidden="true">A&amp;S</span>
+      <span class="logo-txt"><b>ALI &amp; SONS</b><small>Building Properties</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="properties.html" class="active">Properties</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <span class="t-moon" aria-hidden="true">☾</span><span class="t-sun" aria-hidden="true">☀</span>
+      </button>
+      <a href="contact.html?intent=inspection" class="btn btn-primary btn-sm" data-magnetic>Book an inspection</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"><i></i></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="container" style="padding-top:clamp(7rem,12vw,9.5rem);">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>/</span> <a href="properties.html">Properties</a> <span>/</span>
+      <span id="crumb-title">Property</span>
+    </div>
+  </div>
+
+  <!-- NOT FOUND -->
+  <div id="not-found" class="container section-tight" style="display:none;">
+    <div class="empty-state">
+      <div class="big">This listing has <span class="serif-it hl-ember">moved on.</span></div>
+      <p>It may have been sold, rented or withdrawn — or the link is incorrect.</p>
+      <a href="properties.html" class="btn btn-primary">Browse all properties <span class="btn-ico">→</span></a>
+    </div>
+  </div>
+
+  <!-- DETAIL -->
+  <div id="detail-root" class="container section-tight">
+    <div class="gallery" id="gallery" style="margin-bottom:.7rem;"></div>
+    <div class="gallery-thumbs" id="gallery-thumbs" style="margin-bottom:clamp(2rem,4vw,3rem);"></div>
+
+    <div class="detail-layout">
+      <div>
+        <span class="property-ref" id="d-ref"></span>
+        <h1 id="d-title" style="font-size:clamp(1.9rem,5vw,3.6rem); letter-spacing:-0.045em; margin:.4rem 0 .5rem;"></h1>
+        <p class="property-loc" id="d-loc" style="font-size:1rem; margin-bottom:clamp(1.5rem,3vw,2.2rem);"></p>
+
+        <div class="spec-grid" style="margin-bottom:clamp(2rem,4vw,3rem);">
+          <div><div class="spec-label">Property type</div><div class="spec-val" id="d-type"></div></div>
+          <div><div class="spec-label">Land / property size</div><div class="spec-val" id="d-size"></div></div>
+          <div id="d-bed-wrap"><div class="spec-label">Bedrooms</div><div class="spec-val" id="d-bed"></div></div>
+          <div id="d-bath-wrap"><div class="spec-label">Bathrooms</div><div class="spec-val" id="d-bath"></div></div>
+        </div>
+
+        <h3>Description</h3>
+        <p id="d-desc" class="text-soft" style="font-size:1.02rem;"></p>
+
+        <div class="divider"></div>
+        <h3>Features</h3>
+        <ul class="feature-list" id="d-features"></ul>
+
+        <div class="divider"></div>
+        <h3>Available documentation</h3>
+        <ul class="doc-list" id="d-docs"></ul>
+        <p class="disclaimer" style="margin-top:1.2rem;">Property information and documentation should be independently verified by the prospective buyer before completing any transaction.</p>
+
+        <div class="divider"></div>
+        <h3>Location</h3>
+        <p class="text-soft" id="d-location-info"></p>
+
+        <div class="divider"></div>
+        <h3>Inspections</h3>
+        <p class="text-soft">Inspections are by appointment. Use <em>Schedule inspection</em> to request a date and time — our team confirms by phone or WhatsApp.</p>
+      </div>
+
+      <aside class="sticky-inquiry">
+        <span class="mono-note">Asking price</span>
+        <div class="price-xl" id="d-price" style="margin:.4rem 0 .8rem;"></div>
+        <span class="chip property-status" id="d-status-badge" style="position:static;"></span>
+        <a class="btn btn-primary btn-block" id="d-schedule" href="#" style="margin-top:1.2rem;">Schedule inspection <span class="btn-ico">→</span></a>
+        <a class="btn btn-whatsapp btn-block" id="d-whatsapp" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-outline btn-block" id="d-call" href="tel:+2347040840578">Call the agent</a>
+
+        <div class="agent-row">
+          <span class="avatar" aria-hidden="true">A&amp;S</span>
+          <div>
+            <div class="testimonial-name">ALI &amp; SONS LTD</div>
+            <div class="testimonial-meta">Akure · Ondo State</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="divider"></div>
+    <div class="section-head" style="margin-bottom:2rem;">
+      <span class="eyebrow">Keep looking</span>
+      <h2 style="font-size:clamp(1.6rem,3.6vw,2.6rem);">You may also like</h2>
+    </div>
+    <div class="grid grid-3" id="related-grid"></div>
+  </div>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<div id="wa-float-host"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/footer.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", async () => {
+    const id = new URLSearchParams(location.search).get("id");
+    showGridLoading("related-grid", 3);
+
+    const allProperties = await getProperties();
+    const property = allProperties.find(p => p.id === id);
+
+    if(!property){
+      document.getElementById("detail-root").style.display = "none";
+      document.getElementById("not-found").style.display = "block";
+      return;
+    }
+
+    document.title = `${property.title} | ALI & SONS LTD`;
+    document.getElementById("meta-desc")
+      .setAttribute("content", `${property.title} in ${property.location} — ${property.priceLabel}. ${property.desc}`);
+
+    document.getElementById("crumb-title").textContent = property.title;
+    document.getElementById("d-ref").textContent   = property.ref;
+    document.getElementById("d-title").textContent = property.title;
+    document.getElementById("d-loc").textContent   = "📍 " + property.location;
+    document.getElementById("d-type").textContent  = property.type + " · " + property.purpose;
+    document.getElementById("d-size").textContent  = property.size;
+    document.getElementById("d-desc").textContent  = property.desc;
+    document.getElementById("d-price").textContent = property.priceLabel;
+
+    if(property.bedrooms) document.getElementById("d-bed").textContent = property.bedrooms;
+    else document.getElementById("d-bed-wrap").style.display = "none";
+
+    if(property.bathrooms) document.getElementById("d-bath").textContent = property.bathrooms;
+    else document.getElementById("d-bath-wrap").style.display = "none";
+
+    const statusBadge = document.getElementById("d-status-badge");
+    statusBadge.textContent = property.status;
+    statusBadge.className = "chip property-status " + statusClass(property.status);
+
+    document.getElementById("d-features").innerHTML = property.features.map(f => `<li>${f}</li>`).join("");
+    document.getElementById("d-docs").innerHTML = property.docs.map(d => `<li>${d}</li>`).join("");
+    document.getElementById("d-location-info").textContent =
+      `Located in ${property.location}, within Akure, Ondo State — an area known for its accessibility and ongoing development. Exact directions are shared once an inspection is scheduled.`;
+
+    const imgs = property.images;
+    document.getElementById("gallery").innerHTML = `
+      <div class="gallery-main"><img src="${imgs[0]}" alt="${property.title} — main view" id="gallery-main-img"></div>
+      <div class="gallery-side">
+        <img src="${imgs[1] || imgs[0]}" alt="${property.title} — view 2" loading="lazy">
+        <img src="${imgs[2] || imgs[0]}" alt="${property.title} — view 3" loading="lazy">
+      </div>`;
+
+    if(imgs.length > 1){
+      const thumbs = document.getElementById("gallery-thumbs");
+      thumbs.innerHTML = imgs.map((src, i) =>
+        `<img src="${src}" alt="${property.title} thumbnail ${i + 1}" class="${i === 0 ? "active" : ""}" data-src="${src}" loading="lazy">`
+      ).join("");
+      thumbs.querySelectorAll("img").forEach(thumb => {
+        thumb.addEventListener("click", () => {
+          document.getElementById("gallery-main-img").src = thumb.dataset.src;
+          thumbs.querySelectorAll("img").forEach(t => t.classList.remove("active"));
+          thumb.classList.add("active");
+        });
+      });
+    }
+
+    document.getElementById("d-schedule").href =
+      `contact.html?intent=inspection&ref=${encodeURIComponent(property.ref)}`;
+    document.getElementById("d-whatsapp").href =
+      waLink(`Hello ALI & SONS LTD, I'm interested in ${property.title} (${property.ref}). Please send me more information.`);
+
+    const sameType = allProperties.filter(p => p.id !== property.id && p.type === property.type).slice(0, 3);
+    renderPropertyGrid("related-grid", sameType.length ? sameType : allProperties.filter(p => p.id !== property.id).slice(0, 3));
+  });
+</script>
+</body>
+</html>
